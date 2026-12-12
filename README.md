@@ -7,6 +7,7 @@
 | Иконка | Мод / Mod | Папка / Folder | Описание / Description | Steam Workshop |
 |---|---|---|---|---|
 | <img src="./BreadCrust/preview.png" width="64" alt="Bread Crust" /> | **Bread Crust / Хлебная корочка** | [BreadCrust](./BreadCrust) | Предмет Тир 1 (`+3` Макс. ОЗ, `+3` Урожая, `-3%` Скорости атаки) / Tier 1 item (`+3` Max HP, `+3` Harvesting, `-3%` Attack Speed) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854948166) |
+| <img src="./Baguette/preview.png" width="64" alt="Baguette" /> | **Baguette / Багет** | [Baguette](./Baguette) | Оружие ближнего боя Тир 1–4 (Тупое + Поддержка, скейл от Ближнего урона и Урожая) / Tier 1–4 melee weapon (Blunt + Support) | — |
 
 ## Сборка любого мода
 
