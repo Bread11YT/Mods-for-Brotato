@@ -1,0 +1,8 @@
+[gd_resource type="Translation" format=2]
+
+[resource]
+locale = "ru"
+messages = PoolStringArray(
+	"WEAPON_PRETZEL", "Крендельки",
+	"EFFECT_PRETZEL_RETURN", "Возвращаются назад и наносят урон врагам на обратном пути"
+)
