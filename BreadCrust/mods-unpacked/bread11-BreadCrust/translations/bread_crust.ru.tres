@@ -1,0 +1,7 @@
+[gd_resource type="Translation" format=2]
+
+[resource]
+locale = "ru"
+messages = PoolStringArray(
+	"ITEM_BREAD_CRUST", "Хлебная корочка"
+)
