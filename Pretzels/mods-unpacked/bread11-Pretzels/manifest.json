@@ -3,7 +3,7 @@
   "namespace": "bread11",
   "version_number": "1.0.0",
   "description": "Добавляет метательное оружие «Крендельки» (Тир 1–4, классы: Примитивное и Поддержка) с механикой бумеранга: пролетают сквозь врагов и наносят урон на обратном пути. / Adds the Pretzels throwing weapon (Tier 1–4, Primitive + Support) with boomerang mechanics: pierces enemies and deals damage on the return flight.",
-  "website_url": "",
+  "website_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855007232",
   "dependencies": [],
   "extra": {
     "godot": {

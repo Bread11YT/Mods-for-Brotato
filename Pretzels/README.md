@@ -8,6 +8,7 @@
   <img src="./mods-unpacked/bread11-Pretzels/weapons/pretzels/pretzel.png" width="100" alt="Pretzels Held Sprite" />
 </p>
 
+- **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3855007232
 - **ID мода:** `bread11-Pretzels`
 - **ID оружия:** `weapon_pretzel` (`weapon_pretzel_1` .. `weapon_pretzel_4`)
 - **Тип:** Дальнее / метательное (`Ranged`, механика бумеранга)
