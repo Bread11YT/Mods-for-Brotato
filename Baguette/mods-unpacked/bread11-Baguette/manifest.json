@@ -1,9 +1,9 @@
 {
   "name": "Baguette",
   "namespace": "bread11",
-  "version_number": "1.0.0",
+  "version_number": "1.0.1",
   "description": "Добавляет оружие ближнего боя «Багет» (Тир 1–4, классы: Тупое и Поддержка) с масштабированием от Ближнего урона и Урожая. / Adds the Baguette melee weapon (Tier 1–4, Blunt + Support) scaling with Melee Damage and Harvesting.",
-  "website_url": "",
+  "website_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854988293",
   "dependencies": [],
   "extra": {
     "godot": {

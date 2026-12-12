@@ -8,6 +8,7 @@
   <img src="./mods-unpacked/bread11-Baguette/weapons/baguette/baguette.png" width="120" alt="Baguette Held Sprite" />
 </p>
 
+- **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3854988293
 - **ID мода:** `bread11-Baguette`
 - **ID оружия:** `weapon_baguette` (`weapon_baguette_1` .. `weapon_baguette_4`)
 - **Классы:** Тупое (`Blunt`) + Поддержка (`Support`)
