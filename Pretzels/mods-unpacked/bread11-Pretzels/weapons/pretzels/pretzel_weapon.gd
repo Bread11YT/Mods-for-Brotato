@@ -3,7 +3,32 @@ extends "res://weapons/ranged/ranged_weapon.gd"
 const PRETZEL_SPRITE_PATH = "res://mods-unpacked/bread11-Pretzels/weapons/pretzels/pretzel.png"
 
 
+func _enter_tree() -> void:
+	var tex := _get_pretzel_texture()
+	if tex != null and has_node("Sprite"):
+		$Sprite.texture = tex
+
+
 func _ready() -> void:
+	var tex := _get_pretzel_texture()
+	if tex != null:
+		if has_node("Sprite"):
+			$Sprite.texture = tex
+		_original_sprite = tex
+		not_throwned_projectile_texture = tex
+		update_sprite(tex)
+
+
+func update_sprite(new_sprite: Texture) -> void:
+	if new_sprite == null or new_sprite.resource_path.ends_with("boomerang.png"):
+		var tex := _get_pretzel_texture()
+		if tex != null:
+			.update_sprite(tex)
+			return
+	.update_sprite(new_sprite)
+
+
+func _get_pretzel_texture() -> Texture:
 	var tex: Texture = null
 	if is_instance_valid(ItemService) and ItemService.has_meta("bread11_pretzel_sprite"):
 		tex = ItemService.get_meta("bread11_pretzel_sprite")
@@ -11,9 +36,7 @@ func _ready() -> void:
 		tex = _load_png_texture(PRETZEL_SPRITE_PATH)
 		if tex != null and is_instance_valid(ItemService):
 			ItemService.set_meta("bread11_pretzel_sprite", tex)
-	if tex != null and has_node("Sprite"):
-		$Sprite.texture = tex
-	._ready()
+	return tex
 
 
 func _load_png_texture(path: String) -> ImageTexture:
