@@ -2,6 +2,11 @@
 
 Мод от **bread11** для **Brotato v1.2+**, добавляющий предмет **Тир 1 (Обычный)** — **«Хлебная корочка»** (`Bread Crust`) с иконкой в стиле оригинальной игры.
 
+<p>
+  <img src="./preview.png" width="180" alt="Bread Crust Preview" />
+  <img src="./mods-unpacked/bread11-BreadCrust/items/bread_crust/bread_crust_icon.png" width="96" alt="Bread Crust Icon" />
+</p>
+
 - **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3854948166
 - **ID мода:** `bread11-BreadCrust`
 - **ID предмета:** `item_bread_crust`
@@ -19,7 +24,7 @@
 ## Структура проекта
 
 ```text
-brotato-bread-crust-mod/
+BreadCrust/
 ├── mods-unpacked/
 │   └── bread11-BreadCrust/
 │       ├── manifest.json
