@@ -9,6 +9,7 @@
 | <img src="./BreadCrust/preview.png" width="64" alt="Bread Crust" /> | **Bread Crust / Хлебная корочка** | [BreadCrust](./BreadCrust) | Предмет Тир 1 (`+3` Макс. ОЗ, `+3` Урожая, `-3%` Скорости атаки) / Tier 1 item (`+3` Max HP, `+3` Harvesting, `-3%` Attack Speed) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854948166) |
 | <img src="./Baguette/preview.png" width="64" alt="Baguette" /> | **Baguette / Багет** | [Baguette](./Baguette) | Оружие ближнего боя Тир 1–4 (Тупое + Поддержка, скейл от Ближнего урона и Урожая) / Tier 1–4 melee weapon (Blunt + Support) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854988293) |
 | <img src="./Pretzels/preview.png" width="64" alt="Pretzels" /> | **Pretzels / Крендельки** | [Pretzels](./Pretzels) | Метательное оружие Тир 1–4 с механикой бумеранга (Примитивное + Поддержка, наносит урон и на возврате) / Tier 1–4 boomerang throwing weapon (Primitive + Support) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855007232) |
+| <img src="./Loaf/preview.png" width="64" alt="Loaf" /> | **Loaf / Хлебушек** | [Loaf](./Loaf) | Хлебный персонаж (уникальный скин буханки, `+12` Урожая, `+1` Макс. ОЗ за каждые `8` Урожая, `+2` Брони) / Playable bread hero (custom loaf skin, Harvesting-to-Max HP scaling) | — |
 
 ## Сборка любого мода
 
