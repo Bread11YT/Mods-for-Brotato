@@ -2,6 +2,8 @@
 
 Мод для **Brotato** от **bread11**, добавляющий оружие ближнего боя **«УПМ»** (*ODM Gear*), вдохновлённое «Атакой титанов».
 
+- **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3855758731
+
 ![OdmGear Preview](./preview.png)
 
 ## Характеристики оружия

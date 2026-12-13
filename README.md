@@ -11,7 +11,7 @@
 | <img src="./Baguette/preview.png" width="64" alt="Baguette" /> | **Baguette / Багет** | [Baguette](./Baguette) | Оружие ближнего боя Тир 1–4 (Тупое + Поддержка, скейл от Ближнего урона и Урожая) / Tier 1–4 melee weapon (Blunt + Support) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854988293) |
 | <img src="./Pretzels/preview.png" width="64" alt="Pretzels" /> | **Pretzels / Крендельки** | [Pretzels](./Pretzels) | Метательное оружие Тир 1–4 с механикой бумеранга (Примитивное + Поддержка, наносит урон и на возврате) / Tier 1–4 boomerang throwing weapon (Primitive + Support) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855007232) |
 | <img src="./Loaf/preview.png" width="64" alt="Loaf" /> | **Loaf / Хлебушек** | [Loaf](./Loaf) | Хлебный персонаж (уникальный скин буханки, `+12` Урожая, `+1` Макс. ОЗ за каждые `8` Урожая, `+2` Брони) / Playable bread hero (custom loaf skin, Harvesting-to-Max HP scaling) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855277461) |
-| <img src="./OdmGear/preview.png" width="64" alt="OdmGear" /> | **ODM Gear / УПМ** | [OdmGear](./OdmGear) | Оружие ближнего боя Тир 1–4 (Холодное + Инструмент): рывок персонажа на тросах к врагу с краткой неуязвимостью / Tier 1–4 melee weapon (Blade + Tool) with grapple dash | — |
+| <img src="./OdmGear/preview.png" width="64" alt="OdmGear" /> | **ODM Gear / УПМ** | [OdmGear](./OdmGear) | Оружие ближнего боя Тир 1–4 (Холодное + Инструмент): рывок персонажа на тросах к врагу с краткой неуязвимостью / Tier 1–4 melee weapon (Blade + Tool) with grapple dash | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855758731) |
 
 ## Сборка любого мода
 
