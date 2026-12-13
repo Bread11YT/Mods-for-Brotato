@@ -1,0 +1,33 @@
+[gd_resource type="Resource" load_steps=9 format=2]
+
+[ext_resource path="res://items/global/weapon_data.gd" type="Script" id=1]
+[ext_resource path="res://mods-unpacked/bread11-OdmGear/weapons/odm_gear/odm_gear.tscn" type="PackedScene" id=2]
+[ext_resource path="res://mods-unpacked/bread11-OdmGear/weapons/odm_gear/2/odm_gear_2_stats.tres" type="Resource" id=3]
+[ext_resource path="res://mods-unpacked/bread11-OdmGear/weapons/odm_gear/3/odm_gear_3_data.tres" type="Resource" id=4]
+[ext_resource path="res://items/sets/blade/blade_set_data.tres" type="Resource" id=5]
+[ext_resource path="res://items/sets/tool/tool_set_data.tres" type="Resource" id=6]
+[ext_resource path="res://mods-unpacked/bread11-OdmGear/weapons/odm_gear/2/odm_gear_2_speed.tres" type="Resource" id=7]
+[ext_resource path="res://mods-unpacked/bread11-OdmGear/weapons/odm_gear/odm_gear_dash_effect.tres" type="Resource" id=8]
+
+[resource]
+script = ExtResource( 1 )
+my_id = "weapon_odm_gear_2"
+unlocked_by_default = true
+can_be_looted = true
+name = "WEAPON_ODM_GEAR"
+tier = 1
+value = 36
+effects = [ ExtResource( 7 ), ExtResource( 8 ) ]
+tracking_text = ""
+is_lockable = true
+unlock_codex_descr_after_get_it = 1
+is_cursed = false
+curse_factor = 0.0
+is_meca = false
+is_mutant = false
+weapon_id = "weapon_odm_gear"
+type = 0
+sets = [ ExtResource( 5 ), ExtResource( 6 ) ]
+scene = ExtResource( 2 )
+stats = ExtResource( 3 )
+upgrades_into = ExtResource( 4 )

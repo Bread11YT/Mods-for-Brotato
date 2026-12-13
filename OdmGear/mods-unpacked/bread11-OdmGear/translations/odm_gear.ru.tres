@@ -1,0 +1,8 @@
+[gd_resource type="Translation" format=2]
+
+[resource]
+locale = "ru"
+messages = PoolStringArray(
+	"WEAPON_ODM_GEAR", "УПМ",
+	"EFFECT_ODM_GEAR_DASH", "При атаке выпускает трос и совершает рывок к врагу с краткой неуязвимостью в полёте"
+)
