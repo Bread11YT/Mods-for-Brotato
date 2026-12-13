@@ -6,6 +6,7 @@
   <img src="./preview.png" width="220" alt="BreadPack Preview" />
 </p>
 
+- **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3855740509
 - **ID мода:** `bread11-BreadPack`
 - **Языки:** Русский / English
 
