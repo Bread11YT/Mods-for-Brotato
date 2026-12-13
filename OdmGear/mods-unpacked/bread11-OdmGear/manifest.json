@@ -1,7 +1,7 @@
 {
   "name": "OdmGear",
   "namespace": "bread11",
-  "version_number": "1.0.0",
+  "version_number": "1.0.1",
   "description": "Добавляет оружие ближнего боя «УПМ» из «Атаки титанов» (Тир 1–4, классы: Холодное и Инструмент): при атаке выпускает стальной трос и совершает стремительный рывок к врагу с краткой неуязвимостью и рассекающим ударом клинков. / Adds the Attack on Titan inspired ODM Gear melee weapon (Tier 1–4, Blade + Tool): fires grapple cables and dashes toward enemies with brief invulnerability and a slashing cleave.",
   "website_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855758731",
   "dependencies": [],

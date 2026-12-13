@@ -9,13 +9,13 @@ var _GrappleVfxScript = preload("res://mods-unpacked/bread11-OdmGear/weapons/odm
 
 
 func _enter_tree() -> void:
-	var tex := _get_odm_texture()
+	var tex: Texture = _get_odm_texture()
 	if tex != null and has_node("Sprite"):
 		$Sprite.texture = tex
 
 
 func _ready() -> void:
-	var tex := _get_odm_texture()
+	var tex: Texture = _get_odm_texture()
 	if tex != null:
 		if has_node("Sprite"):
 			$Sprite.texture = tex
@@ -24,17 +24,17 @@ func _ready() -> void:
 
 
 func _exit_tree() -> void:
-	var player := _get_player_node()
+	var player: Node2D = _get_player_node()
 	if player != null and player.has_meta(ODM_STATE_META):
 		var state: Dictionary = player.get_meta(ODM_STATE_META)
-		if state.get("owner_id", 0) == get_instance_id():
+		if int(state.get("owner_id", 0)) == get_instance_id():
 			state["is_dashing"] = false
 		_clear_odm_invulnerability(player, state)
 
 
 func update_sprite(new_sprite: Texture) -> void:
 	if new_sprite == null or new_sprite.resource_path.ends_with("icon.png") or new_sprite.resource_path.ends_with("sword.png"):
-		var tex := _get_odm_texture()
+		var tex: Texture = _get_odm_texture()
 		if tex != null:
 			.update_sprite(tex)
 			return
@@ -43,14 +43,14 @@ func update_sprite(new_sprite: Texture) -> void:
 
 func shoot() -> void:
 	_launch_odm_grapple()
-	var saved_range: int = current_stats.max_range
+	var saved_range: int = int(current_stats.max_range)
 	current_stats.max_range = int(min(saved_range, MAX_MELEE_REACH_DURING_DASH))
 	.shoot()
 	current_stats.max_range = saved_range
 
 
 func _physics_process(delta: float) -> void:
-	var player := _get_player_node()
+	var player: Node2D = _get_player_node()
 	if player == null:
 		return
 	if player.get("dead") == true:
@@ -63,57 +63,66 @@ func _physics_process(delta: float) -> void:
 		return
 
 	var state: Dictionary = player.get_meta(ODM_STATE_META)
-	if state.get("is_dashing", false) and state.get("owner_id", 0) == get_instance_id():
-		state["elapsed"] += delta
-		var dur: float = max(state.get("duration", 0.13), 0.01)
-		var t: float = clamp(state["elapsed"] / dur, 0.0, 1.0)
+	if bool(state.get("is_dashing", false)) and int(state.get("owner_id", 0)) == get_instance_id():
+		state["elapsed"] = float(state.get("elapsed", 0.0)) + delta
+		var dur: float = max(float(state.get("duration", 0.13)), 0.01)
+		var t: float = clamp(float(state["elapsed"]) / dur, 0.0, 1.0)
 		var eased: float = 1.0 - (1.0 - t) * (1.0 - t)
-		var next_pos: Vector2 = state["start_pos"].linear_interpolate(state["end_pos"], eased)
+		var s_pos: Vector2 = state["start_pos"]
+		var e_pos: Vector2 = state["end_pos"]
+		var next_pos: Vector2 = s_pos.linear_interpolate(e_pos, eased)
 		player.global_position = _clamp_to_arena(next_pos, player)
 		if t >= 1.0:
 			state["is_dashing"] = false
 
-	if state.get("applied_invuln", false) and not state.get("is_dashing", false):
-		if OS.get_ticks_msec() >= state.get("invuln_until_ms", 0):
+	if bool(state.get("applied_invuln", false)) and not bool(state.get("is_dashing", false)):
+		if OS.get_ticks_msec() >= int(state.get("invuln_until_ms", 0)):
 			_clear_odm_invulnerability(player, state)
 
 
 func _launch_odm_grapple() -> void:
-	var player := _get_player_node()
+	var player: Node2D = _get_player_node()
 	if player == null or player.get("dead") == true:
 		return
 
 	var start_pos: Vector2 = player.global_position
 	var target_node: Node2D = null
-	var target_pos: Vector2
+	var target_pos: Vector2 = start_pos
 
-	if is_instance_valid(_current_target) and _current_target.get("dead") != true:
-		target_node = _current_target
-		target_pos = _current_target.global_position
-	else:
-		var aim_dir := Vector2.RIGHT.rotated(rotation)
+	if typeof(_current_target) == TYPE_ARRAY:
+		if _current_target.size() > 0 and is_instance_valid(_current_target[0]):
+			var cand = _current_target[0]
+			if cand is Node2D and cand.get("dead") != true:
+				target_node = cand as Node2D
+				target_pos = Utils.get_target_position(target_node, start_pos)
+	elif typeof(_current_target) == TYPE_OBJECT and is_instance_valid(_current_target):
+		var cand_obj = _current_target
+		if cand_obj is Node2D and cand_obj.get("dead") != true:
+			target_node = cand_obj as Node2D
+			target_pos = target_node.global_position
+
+	if target_node == null:
+		var aim_dir: Vector2 = Vector2.RIGHT.rotated(rotation)
 		target_pos = start_pos + aim_dir * float(current_stats.max_range) * 0.75
 
-	var to_target := target_pos - start_pos
-	var dist := to_target.length()
-	var dir := to_target.normalized() if dist > 1.0 else Vector2.RIGHT.rotated(rotation)
+	var to_target: Vector2 = target_pos - start_pos
+	var dist: float = to_target.length()
+	var dir: Vector2 = to_target.normalized() if dist > 1.0 else Vector2.RIGHT.rotated(rotation)
 
 	# Land slightly beside/past close enemies or right on edge of larger targets
-	var desired_dash_dist: float
-	if dist < 55.0:
-		desired_dash_dist = 65.0
-	else:
+	var desired_dash_dist: float = 65.0
+	if dist >= 55.0:
 		desired_dash_dist = min(dist + 22.0, float(current_stats.max_range) * 0.95)
 
-	var end_pos := _clamp_to_arena(start_pos + dir * desired_dash_dist, player)
-	var actual_dist := start_pos.distance_to(end_pos)
-	var dash_duration := clamp(actual_dist / 1650.0, 0.09, 0.16)
+	var end_pos: Vector2 = _clamp_to_arena(start_pos + dir * desired_dash_dist, player)
+	var actual_dist: float = start_pos.distance_to(end_pos)
+	var dash_duration: float = clamp(actual_dist / 1650.0, 0.09, 0.16)
 
-	var state := _get_or_create_odm_state(player)
-	var now_ms := OS.get_ticks_msec()
+	var state: Dictionary = _get_or_create_odm_state(player)
+	var now_ms: int = OS.get_ticks_msec()
 
-	var started_dash := false
-	if not state.get("is_dashing", false) and now_ms >= state.get("cooldown_until_ms", 0) and actual_dist > 14.0:
+	var started_dash: bool = false
+	if not bool(state.get("is_dashing", false)) and now_ms >= int(state.get("cooldown_until_ms", 0)) and actual_dist > 14.0:
 		state["is_dashing"] = true
 		state["owner_id"] = get_instance_id()
 		state["start_pos"] = start_pos
@@ -131,13 +140,14 @@ func _launch_odm_grapple() -> void:
 	if is_instance_valid(vfx_parent) and _GrappleVfxScript != null:
 		var vfx: Node2D = _GrappleVfxScript.new()
 		vfx_parent.add_child(vfx)
-		vfx.setup(player, target_node, target_pos, dash_duration if started_dash else 0.10)
+		var vfx_dur: float = dash_duration if started_dash else 0.10
+		vfx.setup(player, target_node, target_pos, vfx_dur)
 
 
 func _get_or_create_odm_state(player: Node) -> Dictionary:
 	if player.has_meta(ODM_STATE_META):
 		return player.get_meta(ODM_STATE_META)
-	var state := {
+	var state: Dictionary = {
 		"is_dashing": false,
 		"owner_id": 0,
 		"start_pos": Vector2.ZERO,
@@ -153,7 +163,7 @@ func _get_or_create_odm_state(player: Node) -> Dictionary:
 
 
 func _clear_odm_invulnerability(player: Node, state: Dictionary) -> void:
-	if not state.get("applied_invuln", false):
+	if not bool(state.get("applied_invuln", false)):
 		return
 	var inv_timer = player.get_node_or_null("InvincibilityTimer")
 	if inv_timer == null or inv_timer.is_stopped():
@@ -163,17 +173,17 @@ func _clear_odm_invulnerability(player: Node, state: Dictionary) -> void:
 
 func _get_player_node() -> Node2D:
 	if is_instance_valid(_parent) and _parent.get("current_weapons") != null:
-		return _parent
+		return _parent as Node2D
 	var node: Node = get_parent()
 	while node != null:
 		if node.get("current_weapons") != null:
-			return node
+			return node as Node2D
 		node = node.get_parent()
 	return null
 
 
 func _clamp_to_arena(pos: Vector2, player: Node) -> Vector2:
-	var rect := Rect2(Vector2(-800, -500), Vector2(1600, 1000))
+	var rect: Rect2 = Rect2(Vector2(-800, -500), Vector2(1600, 1000))
 	if is_instance_valid(ZoneService) and ZoneService.has_method("get_current_zone_rect"):
 		rect = ZoneService.get_current_zone_rect()
 	elif player != null and player.get("zone_min_pos") != null and player.get("zone_max_pos") != null:
@@ -182,7 +192,7 @@ func _clamp_to_arena(pos: Vector2, player: Node) -> Vector2:
 		if max_p.x > min_p.x and max_p.y > min_p.y:
 			rect = Rect2(min_p, max_p - min_p)
 
-	var margin := 48.0
+	var margin: float = 48.0
 	if rect.size.x > margin * 2.0 and rect.size.y > margin * 2.0:
 		return Vector2(
 			clamp(pos.x, rect.position.x + margin, rect.position.x + rect.size.x - margin),
@@ -203,14 +213,14 @@ func _get_odm_texture() -> Texture:
 
 
 func _load_png_texture(path: String) -> ImageTexture:
-	var file := File.new()
+	var file: File = File.new()
 	if file.open(path, File.READ) != OK:
 		return null
-	var buf := file.get_buffer(file.get_len())
+	var buf: PoolByteArray = file.get_buffer(file.get_len())
 	file.close()
-	var img := Image.new()
+	var img: Image = Image.new()
 	if img.load_png_from_buffer(buf) != OK:
 		return null
-	var tex := ImageTexture.new()
+	var tex: ImageTexture = ImageTexture.new()
 	tex.create_from_image(img, Texture.FLAG_FILTER)
 	return tex
