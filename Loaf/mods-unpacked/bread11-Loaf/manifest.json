@@ -3,7 +3,7 @@
   "namespace": "bread11",
   "version_number": "1.0.0",
   "description": "Добавляет играбельного хлебного персонажа «Хлебушек» с уникальным обликом в арене, бонусом к Урожаю, Броне, лечению от расходников и ростом Макс. ОЗ от Урожая. / Adds the playable bread hero Loaf with custom in-game bread skin, Harvesting, Armor, consumable heal bonus, and Max HP scaling from Harvesting.",
-  "website_url": "",
+  "website_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855277461",
   "dependencies": [],
   "extra": {
     "godot": {

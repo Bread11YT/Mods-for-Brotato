@@ -8,6 +8,7 @@
   <img src="./mods-unpacked/bread11-Loaf/characters/loaf/loaf_skin.png" width="110" alt="Loaf Skin" />
 </p>
 
+- **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3855277461
 - **ID мода:** `bread11-Loaf`
 - **ID персонажа:** `character_loaf`
 
