@@ -1,0 +1,29 @@
+{
+  "name": "BreadPack",
+  "namespace": "bread11",
+  "version_number": "1.0.0",
+  "description": "Полный хлебный пак от bread11: объединяет персонажа «Хлебушек», предмет «Хлебная корочка», оружие «Багет» и бумеранг-оружие «Крендельки» в одном моде. / Complete bakery pack by bread11: Loaf hero, Bread Crust item, Baguette melee weapon, and Pretzels boomerang weapon all in one mod.",
+  "website_url": "",
+  "dependencies": [],
+  "extra": {
+    "godot": {
+      "authors": [
+        "bread11"
+      ],
+      "compatible_game_version": [
+        "1.2.X.X"
+      ],
+      "compatible_mod_loader_version": [
+        "6.3.0"
+      ],
+      "optional_dependencies": [],
+      "load_before": [],
+      "tags": [
+        "Items",
+        "Weapons",
+        "Characters"
+      ],
+      "description_rich": "Complete bread-themed expansion for Brotato: Loaf character, Bread Crust item, Baguette weapon, and Pretzels boomerang weapon."
+    }
+  }
+}

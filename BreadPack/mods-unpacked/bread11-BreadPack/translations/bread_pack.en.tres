@@ -1,0 +1,11 @@
+[gd_resource type="Translation" format=2]
+
+[resource]
+locale = "en"
+messages = PoolStringArray(
+	"ITEM_BREAD_CRUST", "Bread Crust",
+	"WEAPON_BAGUETTE", "Baguette",
+	"WEAPON_PRETZEL", "Pretzels",
+	"EFFECT_PRETZEL_RETURN", "Returns to you, dealing damage to enemies on the way back",
+	"CHARACTER_LOAF", "Loaf"
+)

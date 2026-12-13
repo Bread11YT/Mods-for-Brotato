@@ -1,0 +1,29 @@
+[gd_resource type="Resource" load_steps=6 format=2]
+
+[ext_resource path="res://items/global/weapon_data.gd" type="Script" id=1]
+[ext_resource path="res://mods-unpacked/bread11-BreadPack/weapons/baguette/baguette.tscn" type="PackedScene" id=2]
+[ext_resource path="res://mods-unpacked/bread11-BreadPack/weapons/baguette/4/baguette_4_stats.tres" type="Resource" id=3]
+[ext_resource path="res://items/sets/blunt/blunt_set_data.tres" type="Resource" id=4]
+[ext_resource path="res://items/sets/support/support_set_data.tres" type="Resource" id=5]
+
+[resource]
+script = ExtResource( 1 )
+my_id = "weapon_baguette_4"
+unlocked_by_default = true
+can_be_looted = true
+name = "WEAPON_BAGUETTE"
+tier = 3
+value = 95
+effects = [  ]
+tracking_text = ""
+is_lockable = true
+unlock_codex_descr_after_get_it = 1
+is_cursed = false
+curse_factor = 0.0
+is_meca = false
+is_mutant = false
+weapon_id = "weapon_baguette"
+type = 0
+sets = [ ExtResource( 4 ), ExtResource( 5 ) ]
+scene = ExtResource( 2 )
+stats = ExtResource( 3 )
