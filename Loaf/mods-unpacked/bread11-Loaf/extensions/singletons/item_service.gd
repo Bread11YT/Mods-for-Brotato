@@ -15,6 +15,7 @@ func _ready() -> void:
 	_register_loaf_character()
 	_ensure_loaf_unlocked()
 	call_deferred("_link_loaf_bakery_weapons")
+	call_deferred("_ensure_loaf_unlocked")
 
 
 func init_unlocked_pool() -> void:
@@ -66,9 +67,39 @@ func _register_loaf_character() -> void:
 func _ensure_loaf_unlocked() -> void:
 	if _loaf_character == null:
 		return
+	if not _characters.has(_loaf_character):
+		_rebuild_characters()
 	var char_hash: int = _loaf_character.get_my_id_hash()
 	if _loaf_character.unlocked_by_default and not ProgressData.characters_unlocked.has(char_hash):
 		ProgressData.characters_unlocked.push_back(char_hash)
+	_ensure_loaf_difficulty_info(char_hash)
+
+
+func _ensure_loaf_difficulty_info(char_hash: int) -> void:
+	if ProgressData.difficulties_unlocked.empty():
+		return
+	var has_entry: bool = false
+	for info in ProgressData.difficulties_unlocked:
+		if info != null and info.character_id_hash == char_hash:
+			has_entry = true
+			break
+	if not has_entry and ProgressData.has_method("add_unlocked_by_default"):
+		ProgressData.add_unlocked_by_default()
+
+	var overall_max: int = 0
+	for info in ProgressData.difficulties_unlocked:
+		if info == null:
+			continue
+		for z_info in info.zones_difficulty_info:
+			if z_info != null and int(z_info.max_selectable_difficulty) > overall_max:
+				overall_max = int(z_info.max_selectable_difficulty)
+
+	if overall_max > 0:
+		for info in ProgressData.difficulties_unlocked:
+			if info != null and info.character_id_hash == char_hash:
+				for z_info in info.zones_difficulty_info:
+					if z_info != null and int(z_info.max_selectable_difficulty) < overall_max:
+						z_info.max_selectable_difficulty = overall_max
 
 
 func _link_loaf_bakery_weapons() -> void:
