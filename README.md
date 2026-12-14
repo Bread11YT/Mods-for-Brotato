@@ -12,6 +12,7 @@
 | <img src="./Pretzels/preview.png" width="64" alt="Pretzels" /> | **Pretzels / Крендельки** | [Pretzels](./Pretzels) | Метательное оружие Тир 1–4 с механикой бумеранга (Примитивное + Поддержка, наносит урон и на возврате) / Tier 1–4 boomerang throwing weapon (Primitive + Support) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855007232) |
 | <img src="./Loaf/preview.png" width="64" alt="Loaf" /> | **Loaf / Хлебушек** | [Loaf](./Loaf) | Хлебный персонаж (уникальный скин буханки, `+12` Урожая, `+1` Макс. ОЗ за каждые `8` Урожая, `+2` Брони) / Playable bread hero (custom loaf skin, Harvesting-to-Max HP scaling) | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855277461) |
 | <img src="./OdmGear/preview.png" width="64" alt="OdmGear" /> | **ODM Gear / УПМ** | [OdmGear](./OdmGear) | Оружие ближнего боя Тир 1–4 (Холодное + Инструмент): рывок персонажа на тросах к врагу с краткой неуязвимостью / Tier 1–4 melee weapon (Blade + Tool) with grapple dash | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855758731) |
+| <img src="./SuperShotgun/preview.png" width="64" alt="SuperShotgun" /> | **Super Shotgun / Супердробовик** | [SuperShotgun](./SuperShotgun) | Двустволка Тир 1–4 с Мясным крюком из DOOM Eternal (Огнестрельное + Тяжёлое): подтягивание на раскалённой цепи с неуязвимостью, залп в упор, отскок и осколки брони / Tier 1–4 ranged weapon (Gun + Heavy) with Meat Hook | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856102846) |
 
 ## Сборка любого мода
 

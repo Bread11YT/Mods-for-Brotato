@@ -1,0 +1,28 @@
+{
+  "name": "SuperShotgun",
+  "namespace": "bread11",
+  "version_number": "1.0.0",
+  "description": "Добавляет двустволку «Супердробовик» с Мясным крюком из DOOM Eternal (Тир 1–4, классы: Огнестрельное и Тяжёлое): выпускает раскалённую цепь, подтягивает персонажа к врагу с краткой неуязвимостью, наносит сокрушительный залп картечью в упор с отскоком назад и выбивает осколки брони при убийстве зацепленной цели. / Adds the DOOM Eternal inspired Super Shotgun with Meat Hook (Tier 1–4, Gun + Heavy): fires a flaming chain to pull you to enemies with brief invulnerability for a point-blank buckshot blast with a recoil hop, and spawns Armor Shards on hooked kills.",
+  "website_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856102846",
+  "dependencies": [],
+  "extra": {
+    "godot": {
+      "authors": [
+        "bread11"
+      ],
+      "compatible_game_version": [
+        "1.2.X.X"
+      ],
+      "compatible_mod_loader_version": [
+        "6.3.0"
+      ],
+      "optional_dependencies": [],
+      "load_before": [],
+      "tags": [
+        "Weapons",
+        "New Mechanics"
+      ],
+      "description_rich": "Adds the Super Shotgun ranged weapon (Tier 1–4, Gun + Heavy) with an underbarrel flaming Meat Hook grapple, point-blank blast, recoil hop, and Armor Shard kill rewards."
+    }
+  }
+}

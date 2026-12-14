@@ -1,0 +1,8 @@
+[gd_resource type="Translation" format=2]
+
+[resource]
+locale = "en"
+messages = PoolStringArray(
+	"WEAPON_SUPER_SHOTGUN", "Super Shotgun",
+	"EFFECT_SUPER_SHOTGUN_HOOK", "Fires a flaming Meat Hook to pull you to enemies with brief invulnerability for a point-blank blast and recoil hop. Slaying hooked enemies spawns Armor Shards (brief shield & -50% hook cooldown)"
+)
