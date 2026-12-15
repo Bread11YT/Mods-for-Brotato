@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://weapons/weapon.tscn" type="PackedScene" id=1]
+[ext_resource path="res://mods-unpacked/bread11-JjkPack/weapons/hollow_purple/hollow_purple_weapon.gd" type="Script" id=2]
+[ext_resource path="res://weapons/shooting_behaviors/ranged_weapon_shooting_behavior.gd" type="Script" id=3]
+
+[sub_resource type="CircleShape2D" id=1]
+resource_local_to_scene = true
+radius = 72.4431
+
+[node name="HollowPurple" instance=ExtResource( 1 )]
+script = ExtResource( 2 )
+
+[node name="Sprite" parent="." index="0"]
+position = Vector2( 28, 0 )
+scale = Vector2( 0.62, 0.62 )
+
+[node name="Muzzle" parent="Sprite" index="1"]
+position = Vector2( 36, 0 )
+
+[node name="CollisionShape2D" parent="Range" index="0"]
+shape = SubResource( 1 )
+
+[node name="ShootingBehavior" parent="." index="4"]
+script = ExtResource( 3 )
+
+[editable path="Sprite/Hitbox"]

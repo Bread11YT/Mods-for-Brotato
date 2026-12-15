@@ -1,0 +1,8 @@
+[gd_resource type="Translation" format=2]
+
+[resource]
+locale = "ru"
+messages = PoolStringArray(
+	"WEAPON_HOLLOW_PURPLE", "Пустота: Фиолетовый",
+	"EFFECT_HOLLOW_PURPLE", "Сливает Синий и Красный в мощную пробивающую сферу пустоты, сметающую орды на своём пути"
+)

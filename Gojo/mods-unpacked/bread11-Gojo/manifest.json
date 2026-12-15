@@ -1,0 +1,27 @@
+{
+  "name": "Gojo",
+  "namespace": "bread11",
+  "version_number": "1.0.0",
+  "description": "Добавляет играбельного персонажа «Годзё Сатору» из «Магической битвы» с уникальным обликом картошки-мага, «Бесконечностью» (+30% Уклонения, кап 80%), +6 Стихийного урона и +15% Скорости атаки. / Adds the playable hero Gojo Satoru from Jujutsu Kaisen with custom skin, Limitless (+30% Dodge, 80% Dodge cap), +6 Elemental Damage, and +15% Attack Speed.",
+  "website_url": "",
+  "dependencies": [],
+  "extra": {
+    "godot": {
+      "authors": [
+        "bread11"
+      ],
+      "compatible_game_version": [
+        "1.2.X.X"
+      ],
+      "compatible_mod_loader_version": [
+        "6.3.0"
+      ],
+      "optional_dependencies": [],
+      "load_before": [],
+      "tags": [
+        "Characters"
+      ],
+      "description_rich": "Adds the playable Jujutsu Kaisen hero Gojo Satoru with custom blindfold skin, 80% dodge cap, Elemental Damage, and Attack Speed."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "JjkPack",
+  "namespace": "bread11",
+  "version_number": "1.0.0",
+  "description": "Полный пак по «Магической битве» (Jujutsu Kaisen) от bread11: персонаж Годзё Сатору, оружие «Пустота: Фиолетовый» (Тир 1–4) и предмет «Палец Сукуны» (Тир 2, до 20 шт.). / Complete Jujutsu Kaisen pack by bread11: Gojo Satoru hero, Hollow Purple weapon (Tier 1–4), and Sukuna's Finger item (Tier 2, max 20).",
+  "website_url": "",
+  "dependencies": [],
+  "extra": {
+    "godot": {
+      "authors": [
+        "bread11"
+      ],
+      "compatible_game_version": [
+        "1.2.X.X"
+      ],
+      "compatible_mod_loader_version": [
+        "6.3.0"
+      ],
+      "optional_dependencies": [],
+      "load_before": [],
+      "tags": [
+        "Characters",
+        "Weapons",
+        "Items"
+      ],
+      "description_rich": "All-in-one Jujutsu Kaisen pack by bread11: Gojo Satoru, Hollow Purple (Tier 1–4), and Sukuna's Finger (Tier 2)."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "HollowPurple",
+  "namespace": "bread11",
+  "version_number": "1.0.0",
+  "description": "Добавляет магическое оружие «Пустота: Фиолетовый» из «Магической битвы» (Тир 1–4, классы: Стихийное и Эфирное): выпускает мощную пробивающую сферу пустоты, сокрушающую орды врагов. / Adds the Jujutsu Kaisen inspired Hollow Purple weapon (Tier 1–4, Elemental + Ethereal): fires a piercing void sphere that tears through enemy hordes.",
+  "website_url": "",
+  "dependencies": [],
+  "extra": {
+    "godot": {
+      "authors": [
+        "bread11"
+      ],
+      "compatible_game_version": [
+        "1.2.X.X"
+      ],
+      "compatible_mod_loader_version": [
+        "6.3.0"
+      ],
+      "optional_dependencies": [],
+      "load_before": [],
+      "tags": [
+        "Weapons",
+        "New Mechanics"
+      ],
+      "description_rich": "Adds the Hollow Purple ranged magic weapon (Tier 1–4, Elemental + Ethereal) firing high-piercing void spheres."
+    }
+  }
+}

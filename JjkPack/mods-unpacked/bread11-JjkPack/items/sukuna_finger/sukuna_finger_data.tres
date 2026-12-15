@@ -1,0 +1,29 @@
+[gd_resource type="Resource" load_steps=6 format=2]
+
+[ext_resource path="res://items/global/item_data.gd" type="Script" id=1]
+[ext_resource path="res://mods-unpacked/bread11-JjkPack/items/sukuna_finger/sukuna_finger_effect_1.tres" type="Resource" id=2]
+[ext_resource path="res://mods-unpacked/bread11-JjkPack/items/sukuna_finger/sukuna_finger_effect_2.tres" type="Resource" id=3]
+[ext_resource path="res://mods-unpacked/bread11-JjkPack/items/sukuna_finger/sukuna_finger_effect_3.tres" type="Resource" id=4]
+[ext_resource path="res://mods-unpacked/bread11-JjkPack/items/sukuna_finger/sukuna_finger_effect_4.tres" type="Resource" id=5]
+
+[resource]
+script = ExtResource( 1 )
+my_id = "item_sukuna_finger"
+unlocked_by_default = true
+can_be_looted = true
+name = "ITEM_SUKUNA_FINGER"
+tier = 1
+value = 42
+effects = [ ExtResource( 2 ), ExtResource( 3 ), ExtResource( 4 ), ExtResource( 5 ) ]
+tracking_text = ""
+is_lockable = true
+unlock_codex_descr_after_get_it = 1
+is_cursed = false
+curse_factor = 0.0
+is_meca = false
+is_mutant = false
+required_dlc_stat = ""
+max_nb = 20
+item_appearances = [  ]
+tags = [ "stat_percent_damage", "stat_elemental_damage", "stat_attack_speed" ]
+minimum_difficulty = 0

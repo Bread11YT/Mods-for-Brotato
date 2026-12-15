@@ -1,0 +1,8 @@
+[gd_resource type="Translation" format=2]
+
+[resource]
+locale = "en"
+messages = PoolStringArray(
+	"WEAPON_HOLLOW_PURPLE", "Hollow Purple",
+	"EFFECT_HOLLOW_PURPLE", "Converges Blue and Red into a giant piercing Void sphere that cuts cleanly through hordes"
+)

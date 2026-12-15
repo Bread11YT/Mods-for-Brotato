@@ -1,0 +1,27 @@
+{
+  "name": "SukunaFinger",
+  "namespace": "bread11",
+  "version_number": "1.0.0",
+  "description": "Добавляет проклятый предмет Тир 2 «Палец Сукуны» из «Магической битвы» (до 20 шт. за забег): +8% Урона, +3 Стихийного урона, +5% Скорости атаки, -1 Брони. / Adds the Jujutsu Kaisen inspired Tier 2 item Sukuna's Finger (max 20 per run): +8% Damage, +3 Elemental Damage, +5% Attack Speed, -1 Armor.",
+  "website_url": "",
+  "dependencies": [],
+  "extra": {
+    "godot": {
+      "authors": [
+        "bread11"
+      ],
+      "compatible_game_version": [
+        "1.2.X.X"
+      ],
+      "compatible_mod_loader_version": [
+        "6.3.0"
+      ],
+      "optional_dependencies": [],
+      "load_before": [],
+      "tags": [
+        "Items"
+      ],
+      "description_rich": "Adds Sukuna's Finger (Tier 2 item, max 20): +8% Damage, +3 Elemental Damage, +5% Attack Speed, -1 Armor."
+    }
+  }
+}
