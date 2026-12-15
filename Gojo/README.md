@@ -2,6 +2,8 @@
 
 Мод для **Brotato** от **bread11**, добавляющий играбельного персонажа **«Годзё Сатору»** (*Gojo Satoru*) из «Магической битвы» с уникальным обликом в арене.
 
+- **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3856807930
+
 ![Gojo Preview](./preview.png)
 
 ## Особенности персонажа
