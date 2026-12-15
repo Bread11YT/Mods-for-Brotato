@@ -2,6 +2,8 @@
 
 Мод для **Brotato** от **bread11**, добавляющий проклятый предмет **Тир 2** — **«Палец Сукуны»** (*Sukuna's Finger*) из «Магической битвы».
 
+- **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3856815226
+
 ![SukunaFinger Preview](./preview.png)
 
 ## Характеристики предмета

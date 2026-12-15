@@ -2,6 +2,8 @@
 
 Единый сборник модов по **«Магической битве»** (*Jujutsu Kaisen*) от **bread11** для **Brotato** — объединяет персонажа, оружие и предмет в одном автономном моде.
 
+- **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3856816159
+
 ![JjkPack Preview](./preview.png)
 
 ## Состав пака

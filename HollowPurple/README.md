@@ -2,6 +2,8 @@
 
 Мод для **Brotato** от **bread11**, добавляющий дальнобойное магическое оружие **«Пустота: Фиолетовый»** (*Hollow Purple*) из «Магической битвы».
 
+- **Steam Workshop:** https://steamcommunity.com/sharedfiles/filedetails/?id=3856815054
+
 ![HollowPurple Preview](./preview.png)
 
 ## Характеристики оружия
